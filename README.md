@@ -1,10 +1,6 @@
-<p align="center">
-  <img src="https://github.com/Jagdish1998.png" alt="Jagdish's GitHub profile picture" width="240" />
-</p>
-
-<a href="https://github.com/Jagdish1998">
+<a href="https://github.com/Jagdish1998/Jagdish1998">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg">
-    <img alt="Jagdish's GitHub Profile README" src="light_mode.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jagdish1998/Jagdish1998/main/dark_mode.svg">
+    <img alt="Jagdish Sahoo's GitHub Profile README" src="https://raw.githubusercontent.com/Jagdish1998/Jagdish1998/main/light_mode.svg">
   </picture>
 </a>

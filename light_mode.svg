@@ -16,59 +16,76 @@ size-adjust: 109%;
 text, tspan {white-space: pre;}
 </style>
 <rect width="985px" height="530px" fill="#f6f8fa" rx="15"/>
-<defs>
-  <clipPath id="avatarClip">
-    <circle cx="170" cy="145" r="85"/>
-  </clipPath>
-</defs>
-<image href="https://github.com/Jagdish1998.png" x="85" y="60" width="170" height="170" preserveAspectRatio="xMidYMid slice" clip-path="url(#avatarClip)"/>
-<text x="15" y="30" fill="#24292f" class="ascii">
-<tspan x="15" y="30">            ;;,, ,;,|g;~,,                      </tspan>
-<tspan x="15" y="50">         ,g@@@@@@l&amp;$$$@|,w$$@gy,            </tspan>
-<tspan x="15" y="70">        $@@@@@@@@@@$@@@@@@@@$$MW$k              </tspan>
-<tspan x="15" y="90">       $$@@@@@@B@@@@@@@@@@@@@$@$$g,$            </tspan>
-<tspan x="15" y="110">     g@llM**'''||%@@@@@$@@$@@@@@@@L$&amp;      </tspan>
-<tspan x="15" y="130">   @$&amp;$F         ''T%M$@@@@@@@@@@@$@$@     </tspan>
-<tspan x="15" y="150">  @@@@F              ']@@@@@@$$@$@@@@          </tspan>
-<tspan x="15" y="170">  @@@$L               |$@@@$$l$@@@@$F          </tspan>
-<tspan x="15" y="190"> ]@@@@L ,@@$@@@@L  ,l@$$$$$$$$$@@@@@           </tspan>
-<tspan x="15" y="210">  %$@@@$}',,gg@||@@@@l@g@ggg|l$&amp;$@@$       </tspan>
-<tspan x="15" y="230">  ]@@@@@'"*TTTTT'F  ]Wl|||''"'$]@@@@ </tspan>
-<tspan x="15" y="250">   $$@M$       ,#    ]gg,,,,,.r'$@$            </tspan>
-<tspan x="15" y="270">    &amp;$L        ' ,, ,,,'T''`    $$L        </tspan>
-<tspan x="15" y="290">     lL         T"||||!   `-    l"'  </tspan>
-<tspan x="15" y="310">     ' |        '||l||||"|L|  L `         </tspan>
-<tspan x="15" y="330">      ''   '|L++=*****""*"||` L|</tspan>
-<tspan x="15" y="350">        |           ,,      |||F               </tspan>
-<tspan x="15" y="370">        '         |||||||| ||l$                </tspan>
-<tspan x="15" y="390">          !                |l&amp;L            </tspan>
-<tspan x="15" y="410">           '!,       |||,||@M|L                </tspan>
-<tspan x="15" y="430">            ||l&amp;$@$$@$$$@$MT|||            </tspan>
-<tspan x="15" y="450">         |    |||lll$$llll|||||L               </tspan>
-<tspan x="15" y="470">    ,;y@        ||||||l||@|||||l               </tspan>
-<tspan x="15" y="490">,g$@$$$@         |||||||||||||||| $g,          </tspan>
-<tspan x="15" y="510">$$$$$$$$@    |    |||||||||||||| |$$@g         </tspan>
+<text x="15" y="22" fill="#24292f" class="ascii" font-size="9.0px">
+<tspan x="15" y="22">                               .,,,.</tspan>
+<tspan x="15" y="32">                           .,:;====;;,</tspan>
+<tspan x="15" y="42">                         ;===+xnnnnxx;</tspan>
+<tspan x="15" y="52">                        .nxrxohhaaaoor.</tspan>
+<tspan x="15" y="62">                        +XhkhkohkXkXko=---    ,</tspan>
+<tspan x="15" y="72">                -:-   -+xxx. ,-+=:  :+x;==.  .;-</tspan>
+<tspan x="15" y="82">                ;xx, .,-    , ,$zn$; rn:      =;</tspan>
+<tspan x="15" y="92">                -     :r$8Xzkkoxro8X-;;nz , ;-.:.</tspan>
+<tspan x="15" y="102">                   .rah+kxn+h%8k$%Bzn;:-r,+Xaxrr;</tspan>
+<tspan x="15" y="112">                .+oXhzahhkXazkaaXBXB8Bar$x-o$Bkkz    ..</tspan>
+<tspan x="15" y="122">             .-nk$WM%88MMMMW%WWMM#M##8$W%ah88M#Wa    ,:,</tspan>
+<tspan x="15" y="132">         .. +ho%W%W%W##@@@@@#W%W#MM@MWM%$az8#M@#Mx   ;=-</tspan>
+<tspan x="15" y="142">           ==aMWWMWMMM#####MM#@#M8MMWMW8%%B$W#M#@8r,:=.</tspan>
+<tspan x="15" y="152">          xx;k##@@@#WM###@#M##@@#######@@#8WMBBW##8x:</tspan>
+<tspan x="15" y="162">         ooxh%WM#@#MWM#@@@@#@@@@@@@@@@@@@@###MMMM@Wo-</tspan>
+<tspan x="15" y="172">       :xk$o8W#@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@#B-  .</tspan>
+<tspan x="15" y="182">       xh$WWM##@@@@@@@@@@@@@@@@@@@@@@@#@##MW@@@@@@@#;,:-.</tspan>
+<tspan x="15" y="192">       ak%M@@@@@@@@@@@@@@@@@@@@@M8XhXkkkkkkk8#@@@@@@x-=;:.</tspan>
+<tspan x="15" y="202">       nBW#@@@@@@@@#MM##@@##%8hnr+rrxznzohkkX%#@@@@@n.;:-.</tspan>
+<tspan x="15" y="212">     -;;XW#@@@##W8Bkaoznnzzn==:-;=rnnzzzakXkXBM@@@@@a.-,.</tspan>
+<tspan x="15" y="222">      -:oM@@@WB$khoznxxxrrrr+;;=+rznzozoakhkX$W@@@@@h==;:-,.</tspan>
+<tspan x="15" y="232">      .;rW@@@#Bhaoooooznnxxxx+=;;=+rnzzoaahhkk$W@@@@a;r+;;::,</tspan>
+<tspan x="15" y="242">      ,=+$@@@@Wkaoozznxxr++==:, .,:+r++rnznzooahaW@#ko+=::;:,</tspan>
+<tspan x="15" y="252">       ..=#@@@Whooznxr+===;::,.,,-=nxnakB8%W%BXaza#$hor=;-.</tspan>
+<tspan x="15" y="262">           W@#kznx+=++rxxnnnr===+raBM#@@@@#@#MWBhn8Xza+=:,</tspan>
+<tspan x="15" y="272">          ;r@MrnxraXBWMM###M8aooahBM@#k%#%zWMBXhona%zh=-.</tspan>
+<tspan x="15" y="282">         -ankMrxh%#@@%@@#kW#MBkznhB8%%8B$$BXonxrrxnWBa;;,</tspan>
+<tspan x="15" y="292">          =orX;;a$8MWk$8B$%%8$h+:rhXaohhaon+===+noz%Br:x+-.</tspan>
+<tspan x="15" y="302">    ,;++:, nxo- -=rnakkkXXhoahz:,:rzz+;;;;;;;:=rzhaW%+-;+;-.</tspan>
+<tspan x="15" y="312">    :+nzx+- ro=,,-,--:==+==rzor, .=rzhn;-----:;rzhXWM=:-,,.</tspan>
+<tspan x="15" y="322">    :=rnoah  nh-:-,,,,,:::;rhr-.  ,;=xnn=----:=+xaXM#r;-.</tspan>
+<tspan x="15" y="332">    ,:==+no=  Xx:;;;;-,..,:r:  ..  -:=xz+=;:::;=xhB##x;-</tspan>
+<tspan x="15" y="342">     ,-. -=+=.oBxrr+=:,,--;++nzoxxnk%%8Xoohzr=+xa$M#Mn;:.</tspan>
+<tspan x="15" y="352">      ..-=xzahkW%or+r;:;;===nBM@@#M@@@@@####Wanh$%##Wx=:.</tspan>
+<tspan x="15" y="362">        ,;+r+xaB#%hx+==+zkk$8#@@@#%W#@###@@@@%a$%##Mh;:,.</tspan>
+<tspan x="15" y="372">          -;:+oX%@MBhz=n%#####MMW%88%8BB888M@M$%##MX,...</tspan>
+<tspan x="15" y="382">          ,=+xaX$W@@M$znM@@M%8XkhhaazohXBB%M@@#@#Mk--,</tspan>
+<tspan x="15" y="392">          -=rnokka%@@#%h8@M8BXXXXkX$8%M#M#@@@@@#Mk;n:</tspan>
+<tspan x="15" y="402">          ,;+xzaaonXM@@##@##MMW#@@@@@@@@@@@@@#MWXx=a:</tspan>
+<tspan x="15" y="412">           ,:=rr; =xo=W@@@@@@@#@@@@@@@@@@@@##MWXzn+;-</tspan>
+<tspan x="15" y="422">             ...  ,nn .aW@@@@@@@@@@@@@@@@#MMW%$on+r;,</tspan>
+<tspan x="15" y="432">                       +xkW#@@@@@@@@@###MW%%Bkoxn;--</tspan>
+<tspan x="15" y="442">                       ;=+xa$%M##MMMMWW%%8$axr+=r-</tspan>
+<tspan x="15" y="452">                    .,  :;;=+rzX%%%%88BBkzr==;-:,</tspan>
+<tspan x="15" y="462">                     .   ;-:;==+xohkkhaz+;:-,...</tspan>
+<tspan x="15" y="472">                       .,-:-..,-,...,,.....  .</tspan>
+<tspan x="15" y="482">                         .,:-,</tspan>
+<tspan x="15" y="492">                            ,,,</tspan>
 </text>
 <text x="390" y="30" fill="#24292f">
-<tspan x="390" y="30">andrew@grant</tspan> -———————————————————————————————————————————-—-
-<tspan x="390" y="50" class="cc">. </tspan><tspan class="key">OS</tspan>:<tspan class="cc"> ........................ </tspan><tspan class="value">Windows 10, Android 14, Linux</tspan>
-<tspan x="390" y="70" class="cc">. </tspan><tspan class="key">Uptime</tspan>:<tspan class="cc" id="age_data_dots"> ...................... </tspan><tspan class="value" id="age_data">22 years, 5 months, 29 days</tspan>
-<tspan x="390" y="90" class="cc">. </tspan><tspan class="key">Host</tspan>:<tspan class="cc"> ............................. </tspan><tspan class="value">TTM Technologies, Inc.</tspan>
-<tspan x="390" y="110" class="cc">. </tspan><tspan class="key">Kernel</tspan>:<tspan class="cc"> ...... </tspan><tspan class="value">CAM (Computer Aided Manufacturing) Operator</tspan>
-<tspan x="390" y="130" class="cc">. </tspan><tspan class="key">IDE</tspan>:<tspan class="cc"> ........................ </tspan><tspan class="value">IDEA 2023.3.2, VSCode 1.96.0</tspan>
+<tspan x="390" y="30">jagdish@sahoo</tspan> -———————————————————————————————————————————-—-
+<tspan x="390" y="50" class="cc">. </tspan><tspan class="key">OS</tspan>:<tspan class="cc"> ............................. </tspan><tspan class="value">Windows 11, macOS, Linux</tspan>
+<tspan x="390" y="70" class="cc">. </tspan><tspan class="key">Uptime</tspan>:<tspan class="cc" id="age_data_dots"> ...................... </tspan><tspan class="value" id="age_data">27 years, 0 months, 0 days</tspan>
+<tspan x="390" y="90" class="cc">. </tspan><tspan class="key">Host</tspan>:<tspan class="cc"> ................................. </tspan><tspan class="value">Persistent Systems</tspan>
+<tspan x="390" y="110" class="cc">. </tspan><tspan class="key">Kernel</tspan>:<tspan class="cc"> ........................... </tspan><tspan class="value">Lead Software Engineer</tspan>
+<tspan x="390" y="130" class="cc">. </tspan><tspan class="key">IDE</tspan>:<tspan class="cc"> .............................. </tspan><tspan class="value">IntelliJ IDEA, VS Code</tspan>
 <tspan x="390" y="150" class="cc">. </tspan>
-<tspan x="390" y="170" class="cc">. </tspan><tspan class="key">Languages</tspan>.<tspan class="key">Programming</tspan>:<tspan class="cc"> ..... </tspan><tspan class="value">Java, Python, JavaScript, C++</tspan>
-<tspan x="390" y="190" class="cc">. </tspan><tspan class="key">Languages</tspan>.<tspan class="key">Computer</tspan>:<tspan class="cc"> ......... </tspan><tspan class="value">HTML, CSS, JSON, LaTeX, YAML</tspan>
-<tspan x="390" y="210" class="cc">. </tspan><tspan class="key">Languages</tspan>.<tspan class="key">Real</tspan>:<tspan class="cc"> ......................... </tspan><tspan class="value">English, Spanish</tspan>
+<tspan x="390" y="170" class="cc">. </tspan><tspan class="key">Languages</tspan>.<tspan class="key">Programming</tspan>:<tspan class="cc"> ..... </tspan><tspan class="value">Java, Python, JavaScript, SQL</tspan>
+<tspan x="390" y="190" class="cc">. </tspan><tspan class="key">Languages</tspan>.<tspan class="key">Computer</tspan>:<tspan class="cc"> ........... </tspan><tspan class="value">HTML, CSS, JSON, YAML, XML</tspan>
+<tspan x="390" y="210" class="cc">. </tspan><tspan class="key">Languages</tspan>.<tspan class="key">Real</tspan>:<tspan class="cc"> ..................... </tspan><tspan class="value">English, Hindi, Odia</tspan>
 <tspan x="390" y="230" class="cc">. </tspan>
-<tspan x="390" y="250" class="cc">. </tspan><tspan class="key">Hobbies</tspan>.<tspan class="key">Software</tspan>:<tspan class="cc"> .... </tspan><tspan class="value">Minecraft Modding, iOS Jailbreaking</tspan>
-<tspan x="390" y="270" class="cc">. </tspan><tspan class="key">Hobbies</tspan>.<tspan class="key">Hardware</tspan>:<tspan class="cc"> ............. </tspan><tspan class="value">Overclocking, Undervolting</tspan>
+<tspan x="390" y="250" class="cc">. </tspan><tspan class="key">Hobbies</tspan>.<tspan class="key">Coding</tspan>:<tspan class="cc"> ............. </tspan><tspan class="value">Competitive Programming, DSA</tspan>
+<tspan x="390" y="270" class="cc">. </tspan><tspan class="key">Hobbies</tspan>.<tspan class="key">Reading</tspan>:<tspan class="cc"> ................. </tspan><tspan class="value">Finance Books, Startups</tspan>
 <tspan x="390" y="310">- Contact</tspan> -——————————————————————————————————————————————-—-
-<tspan x="390" y="330" class="cc">. </tspan><tspan class="key">Email</tspan>.<tspan class="key">Personal</tspan>:<tspan class="cc"> ..................... </tspan><tspan class="value">agrantnmac@gmail.com</tspan>
-<tspan x="390" y="350" class="cc">. </tspan><tspan class="key">Email</tspan>.<tspan class="key">Personal</tspan>:<tspan class="cc"> .................... </tspan><tspan class="value">andrew@grant.software</tspan>
-<tspan x="390" y="370" class="cc">. </tspan><tspan class="key">Email</tspan>.<tspan class="key">Work</tspan>:<tspan class="cc"> ..................... </tspan><tspan class="value">Andrew.Grant@ttmtech.com</tspan>
-<tspan x="390" y="390" class="cc">. </tspan><tspan class="key">LinkedIn</tspan>:<tspan class="cc"> .................................... </tspan><tspan class="value">Andrew6rant</tspan>
-<tspan x="390" y="410" class="cc">. </tspan><tspan class="key">Discord</tspan>:<tspan class="cc"> ..................................... </tspan><tspan class="value">andrew6rant</tspan>
+<tspan x="390" y="330" class="cc">. </tspan><tspan class="key">Email</tspan>.<tspan class="key">Personal</tspan>:<tspan class="cc"> ................ </tspan><tspan class="value">jagdish.cet.edu@gmail.com</tspan>
+<tspan x="390" y="350" class="cc">. </tspan><tspan class="key">LinkedIn</tspan>:<tspan class="cc"> ................................... </tspan><tspan class="value">jagdishsahoo</tspan>
+<tspan x="390" y="370" class="cc">. </tspan><tspan class="key">Twitter</tspan>:<tspan class="cc"> ................................... </tspan><tspan class="value">JagdishSahoo5</tspan>
+<tspan x="390" y="390" class="cc">. </tspan><tspan class="key">LeetCode</tspan>:<tspan class="cc"> .................................... </tspan><tspan class="value">jagdish1998</tspan>
+<tspan x="390" y="410" class="cc">. </tspan><tspan class="key">GeeksForGeeks</tspan>:<tspan class="cc"> ............................... </tspan><tspan class="value">jagdish1998</tspan>
 <tspan x="390" y="450">- GitHub Stats</tspan> -—————————————————————————————————————————-—-
 <tspan x="390" y="470" class="cc">. </tspan><tspan class="key">Repos</tspan>:<tspan class="cc" id="repo_data_dots"> .... </tspan><tspan class="value" id="repo_data">95</tspan> {<tspan class="key">Contributed</tspan>: <tspan class="value" id="contrib_data">133</tspan>} | <tspan class="key">Stars</tspan>:<tspan class="cc" id="star_data_dots"> ........... </tspan><tspan class="value" id="star_data">342</tspan>
 <tspan x="390" y="490" class="cc">. </tspan><tspan class="key">Commmits</tspan>:<tspan class="cc" id="commit_data_dots"> ................. </tspan><tspan class="value" id="commit_data">2,116</tspan> | <tspan class="key">Followers</tspan>:<tspan class="cc" id="follower_data_dots"> ....... </tspan><tspan class="value" id="follower_data">196</tspan>
