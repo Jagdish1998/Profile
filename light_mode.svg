@@ -21,7 +21,7 @@ text, tspan {white-space: pre;}
     <circle cx="170" cy="145" r="85"/>
   </clipPath>
 </defs>
-<image href="photograph.JPG" x="85" y="60" width="170" height="170" preserveAspectRatio="xMidYMid slice" clip-path="url(#avatarClip)"/>
+<image href="https://github.com/Jagdish1998.png" x="85" y="60" width="170" height="170" preserveAspectRatio="xMidYMid slice" clip-path="url(#avatarClip)"/>
 <text x="15" y="30" fill="#24292f" class="ascii">
 <tspan x="15" y="30">            ;;,, ,;,|g;~,,                      </tspan>
 <tspan x="15" y="50">         ,g@@@@@@l&amp;$$$@|,w$$@gy,            </tspan>

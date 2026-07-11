@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="photograph.JPG" alt="My profile photo" width="240" />
+  <img src="https://github.com/Jagdish1998.png" alt="Jagdish's GitHub profile picture" width="240" />
 </p>
 
 <a href="https://github.com/Jagdish1998">
